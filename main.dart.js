@@ -73842,9 +73842,10 @@ if(g.d)q=A.ix(0,-8,0)
 else{q=new A.aF(new Float64Array(16))
 q.ci()}p=g.d?1.04:1
 o=g.a
-if(o.Q.length!==0)o=g.Xi()
-else{n=o.e
-if(n.length===0){m=B.d.t(o.c.toLowerCase(),"request")
+n=o.e
+if(n.length!==0)o=B.d.aY(n,"http")?new A.qh(A.aq2(f,f,new A.qJ(n,1,f,B.SM)),B.dg,B.F,f):A.ako(n,B.F,B.dg)
+else if(o.Q.length!==0)o=g.Xi()
+else{m=B.d.t(o.c.toLowerCase(),"request")
 o=A.iH(f,A.b9(f,f,B.k,f,f,new A.b8(B.o.ar(0.16),f,f,f,f,f,B.aH),f,180,f,f,f,f,180),f,f,f,-35,-50,f)
 n=A.iH(-80,A.b9(f,f,B.k,f,f,new A.b8(B.Jf.ar(0.14),f,f,f,f,f,B.aH),f,210,f,f,f,f,210),f,f,-25,f,f,f)
 l=B.i.ar(0.1)
@@ -73853,7 +73854,7 @@ j=A.cY(B.ls,1)
 l=A.b9(f,A.akm(m?B.DW:B.DZ,f,f,B.i,f,f,f,f,f,f,f,38,f,f),B.k,f,f,new A.b8(l,f,j,k,f,f,B.G),f,76,f,f,f,f,76)
 k=t.p
 k=A.b9(f,A.h4(B.bf,A.c([o,n,A.mO(A.cy(A.c([l,B.xw,A.bn(m?"ON-DEMAND DELIVERY":"JEWELRY MARKETPLACE",f,f,B.PT,f)],k),B.y,B.w,B.av),f,f)],k),B.k_),B.k,f,f,B.z0,f,f,f,f,f,f,f)
-o=k}else o=B.d.aY(n,"http")?new A.qh(A.aq2(f,f,new A.qJ(n,1,f,B.SM)),B.dg,B.F,f):A.ako(n,B.F,B.dg)}n=A.iH(0,A.b9(f,f,B.k,f,f,new A.b8(f,f,f,f,f,new A.eB(B.hw,B.kq,B.aD,A.c([B.l.ar(0.4),B.u],t.Y),f,f),B.G),f,50,f,f,f,f,f),f,f,0,0,f,f)
+o=k}n=A.iH(0,A.b9(f,f,B.k,f,f,new A.b8(f,f,f,f,f,new A.eB(B.hw,B.kq,B.aD,A.c([B.l.ar(0.4),B.u],t.Y),f,f),B.G),f,50,f,f,f,f,f),f,f,0,0,f,f)
 l=g.d?1:0
 k=B.l.ar(0.5)
 j=t.p
