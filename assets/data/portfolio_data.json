@@ -14,7 +14,7 @@
   },
   "stats": [
     {
-      "title": "3+",
+      "title": "3",
       "subtitle": "Years Experience",
       "icon": "briefcase"
     },
@@ -317,7 +317,7 @@
     },
     {
       "name": "Cloudinary",
-      "icon": "images"
+      "icon": "server"
     },
     {
       "name": "Arabic / English RTL",
