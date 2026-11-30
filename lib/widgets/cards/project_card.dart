@@ -338,21 +338,21 @@ class _ProjectCardState extends State<ProjectCard> {
                     AnimatedScale(
                       duration: const Duration(milliseconds: 500),
                       scale: isHovered ? 1.04 : 1.0,
-                      child: widget.screenshots.isNotEmpty
+                      child: widget.imageUrl.isNotEmpty
+                          ? (widget.imageUrl.startsWith('http')
+                              ? Image.network(
+                                  widget.imageUrl,
+                                  fit: BoxFit.cover,
+                                  alignment: Alignment.center,
+                                )
+                              : Image.asset(
+                                  widget.imageUrl,
+                                  fit: BoxFit.cover,
+                                  alignment: Alignment.center,
+                                ))
+                          : widget.screenshots.isNotEmpty
                           ? _buildScreenshotPreview()
-                          : widget.imageUrl.isEmpty
-                          ? _buildPreviewPlaceholder()
-                          : widget.imageUrl.startsWith('http')
-                          ? Image.network(
-                              widget.imageUrl,
-                              fit: BoxFit.cover,
-                              alignment: Alignment.center,
-                            )
-                          : Image.asset(
-                              widget.imageUrl,
-                              fit: BoxFit.cover,
-                              alignment: Alignment.center,
-                            ),
+                          : _buildPreviewPlaceholder(),
                     ),
                     // Subtle bottom gradient for mobile chip readability
                     Positioned(
