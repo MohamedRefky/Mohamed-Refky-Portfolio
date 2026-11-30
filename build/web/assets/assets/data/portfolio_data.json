@@ -103,6 +103,51 @@
       "liveDemoUrl": null
     },
     {
+      "title": "Mazid Silver — Jewelry E-Commerce",
+      "description": "Bilingual (English and Arabic RTL) B2B and B2C silver jewelry platform for the UAE market, with separate customer and admin apps sharing a Supabase backend. The customer app supports server-driven UI, configurable product options, live silver pricing, and wholesale pricing; the admin app includes analytics, order workflows, wholesale approvals, bulk image uploads, and role-based access with MFA and biometric login across 59 RPC endpoints.",
+      "imageUrl": "assets/images/mazid_mart.jpg",
+      "screenshots": [],
+      "technologies": [
+        "Flutter",
+        "BLoC/Cubit",
+        "Freezed",
+        "GetIt",
+        "GoRouter",
+        "Supabase",
+        "Firebase (FCM)",
+        "Cloudinary",
+        "Dio"
+      ],
+      "appStoreUrl": "https://apps.apple.com/ae/app/mazidmart/id6767023443",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_customer",
+      "additionalLinks": [
+        {
+          "label": "Admin App Store",
+          "url": "https://apps.apple.com/ae/app/mazid/id6766320475"
+        },
+        {
+          "label": "Admin Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_admin"
+        }
+      ]
+    },
+    {
+      "title": "Request — Multi-Vendor Ordering & Delivery",
+      "description": "Cross-platform ordering and delivery app with multi-vendor checkout, Arabic RTL localization, delivery fees, coupons, wallet and cash-on-delivery options. Integrates the client's REST backend with Firebase Cloud Messaging and Google Maps for address selection and order tracking; shipped on the App Store and Google Play, where it has 1K+ downloads.",
+      "imageUrl": "assets/images/request_app.jpg",
+      "screenshots": [],
+      "technologies": [
+        "Flutter",
+        "GetX",
+        "REST API",
+        "Firebase (FCM)",
+        "Google Maps",
+        "Arabic RTL"
+      ],
+      "appStoreUrl": "https://apps.apple.com/us/app/request-%D8%A7%D8%B7%D9%84%D8%A8/id6756569829",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.Request.request"
+    },
+    {
       "title": "Eduon LMS",
       "description": "All-in-one learning app with structured learning paths and roadmaps, in-app video streaming with real-time progress tracking, secure Firebase Auth, background notifications, and a community hub connecting 8+ tech organizations (IEEE, GDG).",
       "imageUrl": "assets/images/EDUON.jpeg",
