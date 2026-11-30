@@ -103,8 +103,8 @@
       "liveDemoUrl": null
     },
     {
-      "title": "Mazid Silver — Jewelry E-Commerce",
-      "description": "Bilingual (English and Arabic RTL) B2B and B2C silver jewelry platform for the UAE market, with separate customer and admin apps sharing a Supabase backend. The customer app supports server-driven UI, configurable product options, live silver pricing, and wholesale pricing; the admin app includes analytics, order workflows, wholesale approvals, bulk image uploads, and role-based access with MFA and biometric login across 59 RPC endpoints.",
+      "title": "MazidMart — Customer App",
+      "description": "Bilingual (English and Arabic RTL) silver jewelry shopping app for the UAE, with B2C and wholesale buying flows. Customers browse curated collections, configure product options, follow live silver prices, save favorites, and track orders, with secure checkout and biometric login.",
       "imageUrl": "assets/images/mazid_mart.jpg",
       "screenshots": [],
       "technologies": [
@@ -115,21 +115,30 @@
         "GoRouter",
         "Supabase",
         "Firebase (FCM)",
-        "Cloudinary",
         "Dio"
       ],
       "appStoreUrl": "https://apps.apple.com/ae/app/mazidmart/id6767023443",
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_customer",
-      "additionalLinks": [
-        {
-          "label": "Admin App Store",
-          "url": "https://apps.apple.com/ae/app/mazid/id6766320475"
-        },
-        {
-          "label": "Admin Google Play",
-          "url": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_admin"
-        }
-      ]
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_customer"
+    },
+    {
+      "title": "MazidMart — Admin App",
+      "description": "Store-management app for the MazidMart silver marketplace. Admins manage customers, products, orders, wholesale approvals, and broadcast notifications from an analytics dashboard. Includes a guided product setup with Cloudinary uploads, 59 Supabase RPC endpoints, admin and super-admin roles, six-digit MFA approval, biometric login, and encrypted session storage.",
+      "imageUrl": "assets/images/mazid_admin.webp",
+      "screenshots": [],
+      "technologies": [
+        "Flutter",
+        "BLoC/Cubit",
+        "Freezed",
+        "GetIt",
+        "GoRouter",
+        "Supabase RPC",
+        "Firebase (FCM)",
+        "Cloudinary",
+        "Dio",
+        "MFA & Biometrics"
+      ],
+      "appStoreUrl": "https://apps.apple.com/ae/app/mazid/id6766320475",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_admin"
     },
     {
       "title": "Request — Multi-Vendor Ordering & Delivery",
