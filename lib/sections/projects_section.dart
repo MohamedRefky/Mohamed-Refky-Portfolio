@@ -53,6 +53,7 @@ class ProjectsSection extends StatelessWidget {
                     githubUrl: project.githubUrl,
                     liveDemoUrl: project.liveDemoUrl,
                     additionalLinks: project.additionalLinks,
+                    screenshots: project.screenshots,
                   )).toList();
 
               return Wrap(

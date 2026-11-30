@@ -166,6 +166,7 @@ class ProjectModel {
   final bool isFeatured;
   final List<String> points;
   final List<ProjectLinkModel> additionalLinks;
+  final List<String> screenshots;
 
   const ProjectModel({
     required this.title,
@@ -179,6 +180,7 @@ class ProjectModel {
     this.isFeatured = false,
     this.points = const [],
     this.additionalLinks = const [],
+    this.screenshots = const [],
   });
 
   factory ProjectModel.fromJson(Map<String, dynamic> json) {
@@ -199,6 +201,9 @@ class ProjectModel {
             .where((link) => link.url.isNotEmpty)
             .toList()
         : <ProjectLinkModel>[];
+    final screenshots = json['screenshots'] is List
+        ? (json['screenshots'] as List).map((item) => item.toString()).toList()
+        : <String>[];
 
     final playStore = json['playStoreUrl'] as String?;
     final appStore = json['appStoreUrl'] as String?;
@@ -217,6 +222,7 @@ class ProjectModel {
       isFeatured: json['is_featured'] as bool? ?? false,
       points: parsedPoints,
       additionalLinks: additionalLinks,
+      screenshots: screenshots,
     );
   }
 }

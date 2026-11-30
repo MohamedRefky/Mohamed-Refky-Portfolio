@@ -17,6 +17,7 @@ class ProjectCard extends StatefulWidget {
   final String? githubUrl;
   final String? liveDemoUrl;
   final List<ProjectLinkModel> additionalLinks;
+  final List<String> screenshots;
 
   const ProjectCard({
     super.key,
@@ -29,6 +30,7 @@ class ProjectCard extends StatefulWidget {
     this.githubUrl,
     this.liveDemoUrl,
     this.additionalLinks = const [],
+    this.screenshots = const [],
   });
 
   @override
@@ -167,6 +169,106 @@ class _ProjectCardState extends State<ProjectCard> {
     );
   }
 
+  Widget _buildScreenshotPreview() {
+    final screenshotPaths = widget.screenshots.take(3).toList();
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final screenshotHeight = constraints.maxHeight * 0.84;
+        final screenshotWidth = screenshotHeight * 230 / 498;
+        return Container(
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF101827), Color(0xFF12352F), Color(0xFF151E2C)],
+            ),
+          ),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              Positioned(
+                top: -70,
+                right: -50,
+                child: Container(
+                  width: 220,
+                  height: 220,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: AppColors.primary.withValues(alpha: 0.16),
+                  ),
+                ),
+              ),
+              Align(
+                alignment: Alignment.bottomCenter,
+                child: Padding(
+                  padding: const EdgeInsets.only(bottom: 12),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      for (var index = 0; index < screenshotPaths.length; index++)
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 6),
+                          child: Transform.translate(
+                            offset: Offset(0, index == 1 ? -12 : 0),
+                            child: Container(
+                              width: screenshotWidth,
+                              height: screenshotHeight,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(16),
+                                border: Border.all(
+                                  color: Colors.white.withValues(alpha: 0.2),
+                                ),
+                                boxShadow: [
+                                  BoxShadow(
+                                    color: Colors.black.withValues(alpha: 0.35),
+                                    blurRadius: 18,
+                                    offset: const Offset(0, 8),
+                                  ),
+                                ],
+                              ),
+                              child: ClipRRect(
+                                borderRadius: BorderRadius.circular(15),
+                                child: Image.asset(
+                                  screenshotPaths[index],
+                                  fit: BoxFit.cover,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
+              Positioned(
+                top: 14,
+                left: 14,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: Colors.black.withValues(alpha: 0.35),
+                    borderRadius: BorderRadius.circular(20),
+                    border: Border.all(color: Colors.white24),
+                  ),
+                  child: const Text(
+                    'APP SCREENS',
+                    style: TextStyle(
+                      color: Colors.white70,
+                      fontSize: 9,
+                      fontWeight: FontWeight.w700,
+                      letterSpacing: 1,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
@@ -236,7 +338,9 @@ class _ProjectCardState extends State<ProjectCard> {
                     AnimatedScale(
                       duration: const Duration(milliseconds: 500),
                       scale: isHovered ? 1.04 : 1.0,
-                      child: widget.imageUrl.isEmpty
+                      child: widget.screenshots.isNotEmpty
+                          ? _buildScreenshotPreview()
+                          : widget.imageUrl.isEmpty
                           ? _buildPreviewPlaceholder()
                           : widget.imageUrl.startsWith('http')
                           ? Image.network(
