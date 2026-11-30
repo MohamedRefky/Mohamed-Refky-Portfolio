@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/models/portfolio_models.dart';
 import '../buttons/primary_button.dart';
 import '../buttons/outline_button.dart';
 import 'package:responsive_framework/responsive_framework.dart';
@@ -15,6 +16,7 @@ class ProjectCard extends StatefulWidget {
   final String? appStoreUrl;
   final String? githubUrl;
   final String? liveDemoUrl;
+  final List<ProjectLinkModel> additionalLinks;
 
   const ProjectCard({
     super.key,
@@ -26,6 +28,7 @@ class ProjectCard extends StatefulWidget {
     this.appStoreUrl,
     this.githubUrl,
     this.liveDemoUrl,
+    this.additionalLinks = const [],
   });
 
   @override
@@ -85,6 +88,81 @@ class _ProjectCardState extends State<ProjectCard> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildPreviewPlaceholder() {
+    final isDelivery = widget.title.toLowerCase().contains('request');
+    return Container(
+      decoration: const BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [Color(0xFF111827), Color(0xFF1E293B), Color(0xFF312E81)],
+        ),
+      ),
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          Positioned(
+            top: -50,
+            right: -35,
+            child: Container(
+              width: 180,
+              height: 180,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppColors.primary.withValues(alpha: 0.16),
+              ),
+            ),
+          ),
+          Positioned(
+            bottom: -80,
+            left: -25,
+            child: Container(
+              width: 210,
+              height: 210,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: Colors.teal.withValues(alpha: 0.14),
+              ),
+            ),
+          ),
+          Center(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 76,
+                  height: 76,
+                  decoration: BoxDecoration(
+                    color: Colors.white.withValues(alpha: 0.1),
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(color: Colors.white24),
+                  ),
+                  child: Icon(
+                    isDelivery
+                        ? Icons.delivery_dining_rounded
+                        : Icons.diamond_rounded,
+                    color: Colors.white,
+                    size: 38,
+                  ),
+                ),
+                const SizedBox(height: 14),
+                Text(
+                  isDelivery ? 'ON-DEMAND DELIVERY' : 'JEWELRY MARKETPLACE',
+                  style: const TextStyle(
+                    color: Colors.white70,
+                    fontSize: 11,
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 1.5,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -158,7 +236,9 @@ class _ProjectCardState extends State<ProjectCard> {
                     AnimatedScale(
                       duration: const Duration(milliseconds: 500),
                       scale: isHovered ? 1.04 : 1.0,
-                      child: widget.imageUrl.startsWith('http')
+                      child: widget.imageUrl.isEmpty
+                          ? _buildPreviewPlaceholder()
+                          : widget.imageUrl.startsWith('http')
                           ? Image.network(
                               widget.imageUrl,
                               fit: BoxFit.cover,
@@ -238,6 +318,13 @@ class _ProjectCardState extends State<ProjectCard> {
                                 ),
                                 onPressed: () => _launchUrl(widget.githubUrl),
                               ),
+                            ...widget.additionalLinks.map(
+                              (link) => OutlineButton(
+                                text: link.label,
+                                icon: const Icon(Icons.open_in_new, size: 15),
+                                onPressed: () => _launchUrl(link.url),
+                              ),
+                            ),
                           ],
                         ),
                       ),
@@ -370,6 +457,18 @@ class _ProjectCardState extends State<ProjectCard> {
                                 isPrimary: false,
                                 onTap: () => _launchUrl(widget.githubUrl),
                               ),
+                            ...widget.additionalLinks.map(
+                              (link) => _buildActionBtn(
+                                text: link.label,
+                                icon: const Icon(
+                                  Icons.open_in_new,
+                                  size: 13,
+                                  color: AppColors.primary,
+                                ),
+                                isPrimary: false,
+                                onTap: () => _launchUrl(link.url),
+                              ),
+                            ),
                           ],
                         ),
                       ],

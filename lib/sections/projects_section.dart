@@ -52,6 +52,7 @@ class ProjectsSection extends StatelessWidget {
                     appStoreUrl: project.appStoreUrl,
                     githubUrl: project.githubUrl,
                     liveDemoUrl: project.liveDemoUrl,
+                    additionalLinks: project.additionalLinks,
                   )).toList();
 
               return Wrap(

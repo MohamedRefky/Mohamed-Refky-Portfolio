@@ -140,6 +140,20 @@ class ExperienceModel {
   }
 }
 
+class ProjectLinkModel {
+  final String label;
+  final String url;
+
+  const ProjectLinkModel({required this.label, required this.url});
+
+  factory ProjectLinkModel.fromJson(Map<String, dynamic> json) {
+    return ProjectLinkModel(
+      label: json['label'] as String? ?? 'Open',
+      url: json['url'] as String? ?? '',
+    );
+  }
+}
+
 class ProjectModel {
   final String title;
   final String description;
@@ -151,6 +165,7 @@ class ProjectModel {
   final String? liveDemoUrl;
   final bool isFeatured;
   final List<String> points;
+  final List<ProjectLinkModel> additionalLinks;
 
   const ProjectModel({
     required this.title,
@@ -163,6 +178,7 @@ class ProjectModel {
     this.liveDemoUrl,
     this.isFeatured = false,
     this.points = const [],
+    this.additionalLinks = const [],
   });
 
   factory ProjectModel.fromJson(Map<String, dynamic> json) {
@@ -174,6 +190,15 @@ class ProjectModel {
     if (json['points'] is List) {
       parsedPoints = (json['points'] as List).map((e) => e.toString()).toList();
     }
+    final additionalLinks = json['additionalLinks'] is List
+        ? (json['additionalLinks'] as List)
+            .whereType<Map>()
+            .map((item) => ProjectLinkModel.fromJson(
+                  Map<String, dynamic>.from(item),
+                ))
+            .where((link) => link.url.isNotEmpty)
+            .toList()
+        : <ProjectLinkModel>[];
 
     final playStore = json['playStoreUrl'] as String?;
     final appStore = json['appStoreUrl'] as String?;
@@ -191,6 +216,7 @@ class ProjectModel {
       githubUrl: (github != null && github.isNotEmpty) ? github : null,
       isFeatured: json['is_featured'] as bool? ?? false,
       points: parsedPoints,
+      additionalLinks: additionalLinks,
     );
   }
 }
