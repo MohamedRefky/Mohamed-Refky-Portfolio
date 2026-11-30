@@ -20,7 +20,7 @@
     },
     {
       "title": "4",
-      "subtitle": "Production Apps Shipped",
+      "subtitle": "Apps Live on Both Stores",
       "icon": "mobileScreen"
     },
     {
@@ -204,7 +204,7 @@
         "Advanced Filtering"
       ],
       "playStoreUrl": null,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/MohamedRefky/Eng.Eslam_Ahmed",
       "liveDemoUrl": "https://eslam-ahmed.pages.dev/"
     },
     {
