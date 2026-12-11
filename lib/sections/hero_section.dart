@@ -102,26 +102,37 @@ class _HeroText extends StatelessWidget {
             .fadeIn(delay: 200.ms, duration: 600.ms)
             .slideX(begin: -0.2, end: 0),
         const SizedBox(height: 12),
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          child: DefaultTextStyle(
-            style: textTheme.displayMedium!.copyWith(
-              color: AppColors.primary,
-              fontSize: isMobile ? 28 : 40,
-              height: 1.2,
-            ),
-            child: AnimatedTextKit(
-              animatedTexts: [
-                TypewriterAnimatedText(
-                  AppConstants.devTitle,
-                  speed: const Duration(milliseconds: 100),
-                ),
-              ],
-              isRepeatingAnimation: false,
+        ShaderMask(
+          blendMode: BlendMode.srcIn,
+          shaderCallback: (bounds) =>
+              AppColors.primaryGradient.createShader(bounds),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: DefaultTextStyle(
+              style: textTheme.displayMedium!.copyWith(
+                color: Colors.white,
+                fontSize: isMobile ? 26 : 38,
+                fontWeight: FontWeight.w700,
+                height: 1.2,
+              ),
+              child: AnimatedTextKit(
+                animatedTexts: [
+                  TypewriterAnimatedText(
+                    AppConstants.devTitle,
+                    speed: const Duration(milliseconds: 80),
+                  ),
+                ],
+                isRepeatingAnimation: false,
+              ),
             ),
           ),
         ),
-        const SizedBox(height: 24),
+        const SizedBox(height: 18),
+        _TechSignatureBar(isMobile: isMobile)
+            .animate()
+            .fadeIn(delay: 450.ms, duration: 500.ms)
+            .slideY(begin: 0.15, end: 0),
+        const SizedBox(height: 22),
         Text(
               AppConstants.devDescription,
               style: textTheme.bodyLarge?.copyWith(fontSize: 18, height: 1.6),
@@ -168,6 +179,102 @@ class _HeroText extends StatelessWidget {
           ],
         ).animate().fadeIn(delay: 800.ms, duration: 500.ms),
       ],
+    );
+  }
+}
+
+class _TechSignatureBar extends StatelessWidget {
+  final bool isMobile;
+
+  const _TechSignatureBar({required this.isMobile});
+
+  @override
+  Widget build(BuildContext context) {
+    const stackItems = [
+      'Flutter & React Native',
+      'Node.js & Fastify',
+      'PostgreSQL, Supabase & Firebase',
+      'Flutter Web & React',
+    ];
+
+    return Container(
+      padding: EdgeInsets.symmetric(
+        horizontal: isMobile ? 12 : 16,
+        vertical: isMobile ? 10 : 11,
+      ),
+      decoration: BoxDecoration(
+        color: AppColors.cardBackground.withValues(alpha: 0.85),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(
+          color: AppColors.primary.withValues(alpha: 0.28),
+          width: 1,
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.primary.withValues(alpha: 0.08),
+            blurRadius: 16,
+            offset: const Offset(0, 4),
+          ),
+        ],
+      ),
+      child: Wrap(
+        spacing: 10,
+        runSpacing: 6,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        alignment: isMobile ? WrapAlignment.center : WrapAlignment.start,
+        children: [
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                width: 8,
+                height: 8,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: AppColors.accent,
+                  boxShadow: [
+                    BoxShadow(
+                      color: AppColors.accent.withValues(alpha: 0.7),
+                      blurRadius: 6,
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              Text(
+                '>_',
+                style: TextStyle(
+                  fontFamily: 'monospace',
+                  fontSize: isMobile ? 12 : 13,
+                  fontWeight: FontWeight.bold,
+                  color: AppColors.primary,
+                ),
+              ),
+            ],
+          ),
+          for (int i = 0; i < stackItems.length; i++) ...[
+            if (i > 0)
+              Text(
+                '•',
+                style: TextStyle(
+                  color: AppColors.primary.withValues(alpha: 0.5),
+                  fontSize: 13,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            Text(
+              stackItems[i],
+              style: TextStyle(
+                fontFamily: 'monospace',
+                fontSize: isMobile ? 12 : 13,
+                fontWeight: FontWeight.w500,
+                color: AppColors.textPrimary.withValues(alpha: 0.9),
+                letterSpacing: 0.2,
+              ),
+            ),
+          ],
+        ],
+      ),
     );
   }
 }

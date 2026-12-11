@@ -67,6 +67,14 @@ class IconHelper {
         return FontAwesomeIcons.globe;
       case 'desktop':
         return FontAwesomeIcons.desktop;
+      case 'react':
+        return FontAwesomeIcons.react;
+      case 'nodeJs':
+        return FontAwesomeIcons.nodeJs;
+      case 'docker':
+        return FontAwesomeIcons.docker;
+      case 'shield':
+        return FontAwesomeIcons.shieldHalved;
       case 'linkedin':
         return FontAwesomeIcons.linkedinIn;
       case 'whatsapp':

@@ -108,7 +108,7 @@ class CvOptionsDialog extends StatelessWidget {
 
             // Subtitle
             Text(
-              'Mohamed Refky — Flutter Developer\n${PortfolioData.personalInfo.yearsOfExperience ?? '3'} Years Experience (Updated 2026)',
+              'Mohamed Refky — ${AppConstants.devTitle}\n${PortfolioData.personalInfo.yearsOfExperience ?? '3'} Years Experience',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                     color: AppColors.textSecondary,
                     height: 1.4,
