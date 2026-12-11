@@ -6,7 +6,7 @@
     "about": "Computer Science graduate (Graduation Project: A+) and Software Engineer with 3 years of experience across Flutter and full-stack development. Delivered 10+ projects, including four live apps on the App Store and Google Play (AROX, MazidMart Customer and Admin, Request), the LOKN full-stack platform, Refaey Farm Tracker, client Flutter Web platforms, and Eduon LMS, while mentoring 400+ students over 650+ hours.",
     "image": "assets/images/my_image.jpg",
     "cv": "https://drive.google.com/file/d/133697e1OfhBOXgimyXtdXWm-KoubQSPn/view?usp=drive_link",
-    "certificatesUrl": "",
+    "certificatesUrl": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link",
     "github": "https://github.com/MohamedRefky",
     "linkedin": "https://www.linkedin.com/in/mohamedrefky/",
     "email": "mohamedrefky9765@gmail.com",
@@ -82,7 +82,9 @@
       "title": "Coding Instructor & Mentor",
       "company": "iSchool — Hybrid",
       "period": "April 2026 – Present",
-      "description": "Taught Python, programming fundamentals, and mobile app development in 650+ live hours across 250+ sessions to 400+ students, online and in person, under Egypt's MCIT Digital Egypt Marvels initiative; selected via a competitive technical evaluation."
+      "description": "Taught Python, programming fundamentals, and mobile app development in 650+ live hours across 250+ sessions to 400+ students, online and in person, under Egypt's MCIT Digital Egypt Marvels initiative; selected via a competitive technical evaluation.",
+      "certificateUrl": "https://drive.google.com/drive/folders/1aTi_xf1-aPiLbEDDZG8CfrvKkZ6lUBAz?usp=sharing",
+      "certificateLabel": "View iSchool Certificate"
     },
     {
       "title": "Flutter Developer (Graduation Project)",
@@ -288,58 +290,74 @@
   ],
   "certificates": [
     {
+      "title": "Coding Instructor & Mentor Certificate",
+      "platform": "iSchool • MCIT Digital Egypt Marvels",
+      "date": "2026 • 650+ teaching hours",
+      "icon": "chalkboardTeacher",
+      "url": "https://drive.google.com/drive/folders/1aTi_xf1-aPiLbEDDZG8CfrvKkZ6lUBAz?usp=sharing"
+    },
+    {
       "title": "Flutter Diploma (Grade: 90%)",
       "platform": "EraaSoft Academy",
       "date": "Sep 2026",
-      "icon": "laptopCode"
+      "icon": "laptopCode",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Mastering Clean Architecture & SOLID Principles",
       "platform": "Usama Elgendy",
       "date": "Apr 2026 • 20 hours",
-      "icon": "layerGroup"
+      "icon": "layerGroup",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Flutter Master Course: From Zero To Hero",
       "platform": "Usama Elgendy",
       "date": "Mar 2026 • 70 hours",
-      "icon": "flutter"
+      "icon": "flutter",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Dart Programming & OOP for Absolute Beginners",
       "platform": "Usama Elgendy",
       "date": "Feb 2026 • 25 hours",
-      "icon": "code"
+      "icon": "code",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "The Ultimate Git & GitHub Course",
       "platform": "Usama Elgendy",
       "date": "Dec 2026 • 9 hours",
-      "icon": "github"
+      "icon": "github",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Build with AI: Masr Edition",
       "platform": "Google for Developers & ITI",
       "date": "Jun 2026",
-      "icon": "brain"
+      "icon": "brain",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Flutter Development Course",
       "platform": "Eng. Tharwat Samy (Online)",
       "date": "2024 – 2025",
-      "icon": "laptopCode"
+      "icon": "laptopCode",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Flutter & Dart Development Course",
       "platform": "EraaSoft",
       "date": "2024 • 120 hours",
-      "icon": "laptopCode"
+      "icon": "laptopCode",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": ".NET Development Training",
       "platform": "Information Technology Institute (ITI)",
       "date": "Jul – Sep 2023 • 120 hours",
-      "icon": "code"
+      "icon": "code",
+      "url": "https://drive.google.com/drive/folders/1rG0ofK33WApGBZ57pDoJ64TsKYCVmUAR?usp=drive_link"
     },
     {
       "title": "Bachelor's in Computer Science (Good)",
