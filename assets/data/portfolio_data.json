@@ -171,7 +171,7 @@
     {
       "title": "LOKN — Full-Stack Video-First Dating Platform",
       "description": "Turborepo full-stack platform (in pre-release testing) combining a 28-screen React Native (Expo) app, a Node.js/Fastify API with 136 operations, and a 19-page React admin portal. Backed by a 60-table PostgreSQL/PostGIS schema, JWT refresh rotation, AES-256-GCM encryption, staff MFA, Stripe & RevenueCat billing, Redis WebSockets, Docker, and 115 Vitest test files.",
-      "imageUrl": "",
+      "imageUrl": "assets/images/LOKN.png",
       "technologies": [
         "React Native (Expo)",
         "TypeScript",
