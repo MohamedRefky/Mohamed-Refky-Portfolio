@@ -2,10 +2,10 @@
   "personalInfo": {
     "name": "Mohamed Refky",
     "title": "Flutter Developer | Mobile App Engineer",
-    "description": "I build production-ready mobile & web apps with Flutter and Clean Architecture — from marketplace platforms on the App Store & Google Play to AI-powered solutions and business dashboards.",
-    "about": "Computer Science graduate (Graduation Project: A+) and Flutter Developer who shipped 6+ production-ready apps. Built AROX — a full-scale marketplace live on App Store & Google Play — along with LMS platforms, AI-powered health apps, and business websites. Passionate about clean code, scalable architecture, and teaching 400+ students how to code.",
+    "description": "Flutter Developer with 3 years of experience building cross-platform mobile apps and responsive web platforms. Delivered 4 production apps to the App Store and Google Play across service marketplaces, jewelry commerce, and multi-vendor delivery.",
+    "about": "Computer Science graduate (Graduation Project: A+) and Flutter Developer with 3 years of experience. Delivered four production apps to the App Store and Google Play: AROX, MazidMart Customer and Admin, and Request. Also built two client Flutter Web platforms and an LMS, and taught 400+ students over 650+ hours.",
     "image": "assets/images/my_image.jpg",
-    "cv": "https://drive.google.com/file/d/1DhmkxmSVydc2uxzJtuN9VmY5KluUZ2UG/view?usp=drive_link",
+    "cv": "https://drive.google.com/file/d/133697e1OfhBOXgimyXtdXWm-KoubQSPn/view?usp=drive_link",
     "github": "https://github.com/MohamedRefky",
     "linkedin": "https://www.linkedin.com/in/mohamedrefky/",
     "email": "mohamedrefky9765@gmail.com",
@@ -14,13 +14,13 @@
   },
   "stats": [
     {
-      "title": "+2",
+      "title": "3",
       "subtitle": "Years Experience",
       "icon": "briefcase"
     },
     {
-      "title": "6+",
-      "subtitle": "Shipped Projects",
+      "title": "4",
+      "subtitle": "Apps Live on Both Stores",
       "icon": "mobileScreen"
     },
     {
@@ -63,10 +63,16 @@
   ],
   "experience": [
     {
-      "title": "Mobile Application Developer",
-      "company": "Freelance — Remote",
-      "period": "April 2026 – Present",
-      "description": "Built AROX, a full-scale service-marketplace platform published on Google Play and the App Store, and delivered 2 business web platforms for clients (The 5th Real Estate, Eng. Islam Ahmed Office)."
+      "title": "Flutter Developer (Freelance, Per-Project)",
+      "company": "Qatfa Code — Remote",
+      "period": "Dec 2025 – Present",
+      "description": "Delivered four production apps to Google Play and the App Store: AROX, MazidMart Customer and Admin, and Request. Build Flutter features with BLoC/Cubit and GetX, integrate REST APIs, Supabase, FCM, and Google Maps, and manage store builds and releases. Continue maintaining AROX with updates, bug fixes, and Admin Dashboard improvements."
+    },
+    {
+      "title": "Freelance Flutter Developer (Independent Projects)",
+      "company": "Remote",
+      "period": "May 2026 – Present",
+      "description": "Delivered two Flutter Web and Firebase platforms for clients: The 5th Real Estate and Eng. Islam Ahmed Office. Independently built Eduon, an LMS with structured learning paths, YouTube streaming, and background notifications."
     },
     {
       "title": "Coding Instructor & Mentor",
@@ -75,16 +81,16 @@
       "description": "Delivered 650+ hours of live instruction and mentorship to 400+ students through online and in-person sessions, selected via a competitive technical evaluation."
     },
     {
-      "title": "Flutter Developer (Training & Graduation Project)",
-      "company": "Training & Graduation Project",
+      "title": "Flutter Developer (Graduation Project)",
+      "company": "Benha University",
       "period": "2024 – 2025",
-      "description": "Completed Flutter & Dart training and built the Diety fitness app as a graduation project."
+      "description": "Built Diety, a fitness and health app with a Python/Flask machine-learning module, and earned an A+ for the graduation project."
     }
   ],
   "projects": [
     {
       "title": "AROX — On-Demand Services Marketplace",
-      "description": "Full-scale on-demand services marketplace with Client and Craftsman modes in one app (60+ screens) and an Admin Dashboard offering app-wide analytics and full control over the platform. Integrates 92 REST API endpoints covering the full client and craftsman lifecycle from signup to final billing, interactive real-time Google Maps to locate nearby craftsmen and tasks, open-bidding, real-time chat, subscription/commission billing, dispute resolution, and FCM push notifications.",
+      "description": "On-demand services marketplace with Client and Craftsman modes in one app, plus an Admin Dashboard for platform-wide operations and analytics. Across 60+ screens, 92 REST endpoints support the full booking-to-billing flow, with live Google Maps, open bidding, real-time chat, subscriptions and commissions, dispute handling, and FCM notifications.",
       "imageUrl": "assets/images/Arox.jpeg",
       "technologies": [
         "Flutter",
@@ -103,8 +109,8 @@
       "liveDemoUrl": null
     },
     {
-      "title": "Mazid Silver — Jewelry E-Commerce",
-      "description": "Bilingual (English and Arabic RTL) B2B and B2C silver jewelry platform for the UAE market, with separate customer and admin apps sharing a Supabase backend. The customer app supports server-driven UI, configurable product options, live silver pricing, and wholesale pricing; the admin app includes analytics, order workflows, wholesale approvals, bulk image uploads, and role-based access with MFA and biometric login across 59 RPC endpoints.",
+      "title": "MazidMart — Customer App",
+      "description": "Bilingual (English and Arabic RTL) silver jewelry store for UAE retail and wholesale buyers. Its home screen is configured from nine backend-driven section types, while real-time per-gram pricing, cached catalog data, product options, favorites, order tracking, and biometric sign-in support the shopping flow.",
       "imageUrl": "assets/images/mazid_mart.jpg",
       "screenshots": [],
       "technologies": [
@@ -115,25 +121,34 @@
         "GoRouter",
         "Supabase",
         "Firebase (FCM)",
-        "Cloudinary",
         "Dio"
       ],
       "appStoreUrl": "https://apps.apple.com/ae/app/mazidmart/id6767023443",
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_customer",
-      "additionalLinks": [
-        {
-          "label": "Admin App Store",
-          "url": "https://apps.apple.com/ae/app/mazid/id6766320475"
-        },
-        {
-          "label": "Admin Google Play",
-          "url": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_admin"
-        }
-      ]
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_customer"
+    },
+    {
+      "title": "MazidMart — Admin App",
+      "description": "Admin app for operating the MazidMart jewelry marketplace, with analytics, customer and catalog management, order workflows, wholesale approvals, and broadcast notifications. A three-step product wizard handles Cloudinary uploads; 59 Supabase RPC endpoints power the workflows, protected by admin roles, six-digit MFA approval, biometrics, and encrypted sessions across mobile, tablet, and desktop layouts.",
+      "imageUrl": "assets/images/mazid_admin.webp",
+      "screenshots": [],
+      "technologies": [
+        "Flutter",
+        "BLoC/Cubit",
+        "Freezed",
+        "GetIt",
+        "GoRouter",
+        "Supabase RPC",
+        "Firebase (FCM)",
+        "Cloudinary",
+        "Dio",
+        "MFA & Biometrics"
+      ],
+      "appStoreUrl": "https://apps.apple.com/ae/app/mazid/id6766320475",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.qatfa.mazid_silver_admin"
     },
     {
       "title": "Request — Multi-Vendor Ordering & Delivery",
-      "description": "Cross-platform ordering and delivery app with multi-vendor checkout, Arabic RTL localization, delivery fees, coupons, wallet and cash-on-delivery options. Integrates the client's REST backend with Firebase Cloud Messaging and Google Maps for address selection and order tracking; shipped on the App Store and Google Play, where it has 1K+ downloads.",
+      "description": "A branded, multi-vendor ordering and delivery app tailored to the client's checkout rules, with Arabic RTL, delivery fees, coupons, wallet, and cash on delivery. REST API, FCM, and Google Maps support address selection and order tracking; released on the App Store in Dec 2025 and has 1K+ Google Play downloads.",
       "imageUrl": "assets/images/request_app.jpg",
       "screenshots": [],
       "technologies": [
@@ -189,7 +204,7 @@
         "Advanced Filtering"
       ],
       "playStoreUrl": null,
-      "githubUrl": null,
+      "githubUrl": "https://github.com/MohamedRefky/Eng.Eslam_Ahmed",
       "liveDemoUrl": "https://eslam-ahmed.pages.dev/"
     },
     {
@@ -293,6 +308,22 @@
       "icon": "bolt"
     },
     {
+      "name": "Supabase",
+      "icon": "database"
+    },
+    {
+      "name": "GetX",
+      "icon": "atom"
+    },
+    {
+      "name": "Cloudinary",
+      "icon": "server"
+    },
+    {
+      "name": "Arabic / English RTL",
+      "icon": "globe"
+    },
+    {
       "name": "Clean Architecture",
       "icon": "layerGroup"
     },
@@ -354,7 +385,9 @@
         "Flutter & Dart",
         "Flutter Web & Responsive UI",
         "Clean Architecture & MVVM",
-        "BLoC / Cubit / Provider",
+        "BLoC / Cubit / GetX / Provider",
+        "Freezed, GetIt & GoRouter",
+        "English / Arabic RTL Localization",
         "Google Maps SDK",
         "Advanced UI & Animations",
         "HTML, CSS, JavaScript (working knowledge)"
@@ -368,6 +401,8 @@
         "Python Flask APIs",
         "Firebase (Auth, Firestore, FCM, Storage)",
         "RESTful API (Dio, HTTP)",
+        "Supabase (PostgreSQL RPC, Realtime)",
+        "Google Maps & Cloudinary",
         "Google Cloud Platform"
       ]
     },
@@ -380,7 +415,9 @@
         "Data Structures & Algorithms",
         "SOLID Principles",
         "Unit Testing & CI/CD",
-        "Machine Learning Basics"
+        "Machine Learning Basics",
+        "Biometric Authentication & MFA",
+        "Role-Based Access Control"
       ]
     },
     {
@@ -389,8 +426,8 @@
       "skills": [
         "Firestore Database",
         "Hive & SharedPreferences",
-        "SQL",
-        "Flutter Secure Storage"
+        "SQL & PostgreSQL",
+        "Flutter Secure Storage & Encrypted Sessions"
       ]
     }
   ],

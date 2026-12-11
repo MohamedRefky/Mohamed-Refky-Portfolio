@@ -12,7 +12,7 @@ class AppConstants {
   static String get devCvPath =>
       PortfolioData.personalInfo.cv.isNotEmpty
           ? PortfolioData.personalInfo.cv
-          : 'https://drive.google.com/file/d/1DhmkxmSVydc2uxzJtuN9VmY5KluUZ2UG/view?usp=drive_link';
+          : 'https://drive.google.com/file/d/133697e1OfhBOXgimyXtdXWm-KoubQSPn/view?usp=drive_link';
 
   // Social Links
   static String get githubUrl =>
