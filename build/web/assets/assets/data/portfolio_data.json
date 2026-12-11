@@ -1,8 +1,8 @@
 {
   "personalInfo": {
     "name": "Mohamed Refky",
-    "title": "Flutter Developer | Mobile App Engineer",
-    "description": "Flutter Developer with 3 years of experience building cross-platform mobile apps and responsive web platforms. Delivered 4 production apps to the App Store and Google Play across service marketplaces, jewelry commerce, and multi-vendor delivery.",
+    "title": "Flutter & Full-Stack Engineer",
+    "description": "Architecting production mobile & web products end to end — from Flutter & React Native apps live on the App Store & Google Play to Node.js, PostgreSQL, Supabase & Firebase backends.",
     "about": "Computer Science graduate (Graduation Project: A+) and Software Engineer with 3 years of experience across Flutter and full-stack development. Delivered 10+ projects, including four live apps on the App Store and Google Play (AROX, MazidMart Customer and Admin, Request), the LOKN full-stack platform, Refaey Farm Tracker, client Flutter Web platforms, and Eduon LMS, while mentoring 400+ students over 650+ hours.",
     "image": "assets/images/my_image.jpg",
     "cv": "https://drive.google.com/file/d/133697e1OfhBOXgimyXtdXWm-KoubQSPn/view?usp=drive_link",
@@ -41,17 +41,17 @@
   "services": [
     {
       "title": "Mobile App Development",
-      "description": "Cross-platform apps built with Flutter — fast, beautiful, and ready to ship on both stores.",
+      "description": "Cross-platform mobile apps built with Flutter & React Native — fast, bilingual RTL-ready, and shipped to both stores.",
       "icon": "mobileScreenButton"
     },
     {
       "title": "Web & Dashboard Development",
-      "description": "Responsive web apps, client portals, and administrative dashboards built with Flutter Web, HTML5, CSS3, and JavaScript.",
+      "description": "Responsive web apps, client portals, and admin dashboards built with Flutter Web, React, HTML5, CSS3, and JavaScript.",
       "icon": "globe"
     },
     {
-      "title": "AI & API Integration",
-      "description": "Connecting apps to Gemini AI, REST APIs, Firebase, and Google Maps to make them smart and real-time.",
+      "title": "Full-Stack, AI & API Systems",
+      "description": "Architecting Node.js/Fastify APIs, PostgreSQL & Supabase backends, Firebase, WebSockets, Gemini AI, and Google Maps.",
       "icon": "server"
     },
     {
@@ -372,6 +372,26 @@
       "icon": "flutter"
     },
     {
+      "name": "React Native (Expo)",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js / Fastify",
+      "icon": "nodeJs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "code"
+    },
+    {
+      "name": "PostgreSQL / PostGIS",
+      "icon": "database"
+    },
+    {
+      "name": "Docker & CI/CD",
+      "icon": "docker"
+    },
+    {
       "name": "Flutter Web",
       "icon": "globe"
     },
@@ -455,55 +475,55 @@
   ],
   "techStack": [
     {
-      "title": "Mobile Development",
+      "title": "Mobile & Web Engineering",
       "icon": "mobileScreen",
       "skills": [
         "Flutter & Dart",
+        "React Native (Expo) & React",
         "Flutter Web & Responsive UI",
+        "TypeScript, JavaScript, HTML, CSS",
         "Clean Architecture & MVVM",
         "BLoC / Cubit / GetX / Provider",
         "Freezed, GetIt & GoRouter",
         "English / Arabic RTL Localization",
-        "Google Maps SDK",
-        "Advanced UI & Animations",
-        "HTML, CSS, JavaScript (working knowledge)"
+        "Google Maps SDK"
       ]
     },
     {
-      "title": "AI & Backend",
+      "title": "Backend, APIs & AI",
       "icon": "server",
       "skills": [
-        "Gemini AI (LLM Integration)",
-        "Python Flask APIs",
-        "Firebase (Auth, Firestore, FCM, Storage)",
-        "RESTful API (Dio, HTTP)",
+        "Node.js & Fastify",
+        "REST APIs & WebSockets",
         "Supabase (PostgreSQL RPC, Realtime)",
-        "Google Maps & Cloudinary",
-        "Google Cloud Platform"
+        "Firebase (Auth, Firestore, FCM, Storage)",
+        "Python Flask APIs",
+        "Gemini AI (LLM Integration)",
+        "Stripe, RevenueCat & Cloudinary"
       ]
     },
     {
-      "title": "Software Engineering",
-      "icon": "code",
+      "title": "Security & Engineering",
+      "icon": "shield",
       "skills": [
-        "Git & GitHub",
-        "OOP & Design Patterns",
-        "Data Structures & Algorithms",
-        "SOLID Principles",
-        "Unit Testing & CI/CD",
-        "Machine Learning Basics",
-        "Biometric Authentication & MFA",
-        "Role-Based Access Control"
+        "Git, GitHub & GitHub Actions",
+        "OOP, SOLID & Design Patterns",
+        "Unit Testing (Flutter Test, Vitest)",
+        "JWT Rotation & AES-256-GCM",
+        "Biometric Auth & TOTP MFA",
+        "Role-Based Access Control",
+        "Docker & CI/CD Pipelines"
       ]
     },
     {
-      "title": "Data & Storage",
+      "title": "Data & Cloud",
       "icon": "database",
       "skills": [
-        "Firestore Database",
+        "PostgreSQL & PostGIS",
+        "Firestore & Redis",
         "Hive & SharedPreferences",
-        "SQL & PostgreSQL",
-        "Flutter Secure Storage & Encrypted Sessions"
+        "Flutter Secure Storage",
+        "Google Cloud Platform & Cloudflare Pages"
       ]
     }
   ],
