@@ -108,6 +108,8 @@ class ExperienceModel {
   final List<String> technologies;
   final String? location;
   final String? type;
+  final String? certificateUrl;
+  final String? certificateLabel;
 
   const ExperienceModel({
     required this.title,
@@ -118,6 +120,8 @@ class ExperienceModel {
     this.technologies = const [],
     this.location,
     this.type,
+    this.certificateUrl,
+    this.certificateLabel,
   });
 
   factory ExperienceModel.fromJson(Map<String, dynamic> json) {
@@ -129,6 +133,7 @@ class ExperienceModel {
     if (json['technologies'] is List) {
       parsedTech = (json['technologies'] as List).map((e) => e.toString()).toList();
     }
+    final certUrl = json['certificateUrl'] as String?;
 
     return ExperienceModel(
       title: json['title'] as String? ?? json['role'] as String? ?? '',
@@ -141,6 +146,8 @@ class ExperienceModel {
       technologies: parsedTech,
       location: json['location'] as String?,
       type: json['type'] as String?,
+      certificateUrl: (certUrl != null && certUrl.isNotEmpty) ? certUrl : null,
+      certificateLabel: json['certificateLabel'] as String?,
     );
   }
 }

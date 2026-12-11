@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:responsive_framework/responsive_framework.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/data/portfolio_data.dart';
 import '../../core/models/portfolio_models.dart';
@@ -165,6 +166,57 @@ class _TimelineItem extends StatelessWidget {
                       fontSize: 15,
                       color: AppColors.textSecondary,
                       height: 1.5,
+                    ),
+                  ),
+                ],
+                if (experience.certificateUrl != null) ...[
+                  const SizedBox(height: 14),
+                  InkWell(
+                    onTap: () async {
+                      final Uri uri = Uri.parse(experience.certificateUrl!);
+                      await launchUrl(
+                        uri,
+                        mode: LaunchMode.externalApplication,
+                      );
+                    },
+                    borderRadius: BorderRadius.circular(20),
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 8,
+                      ),
+                      decoration: BoxDecoration(
+                        color: AppColors.primary.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(20),
+                        border: Border.all(
+                          color: AppColors.primary.withValues(alpha: 0.35),
+                        ),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(
+                            Icons.verified_outlined,
+                            size: 16,
+                            color: AppColors.secondary,
+                          ),
+                          const SizedBox(width: 8),
+                          Text(
+                            experience.certificateLabel ?? 'View Certificate',
+                            style: const TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w600,
+                              color: AppColors.secondary,
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          const Icon(
+                            Icons.open_in_new,
+                            size: 14,
+                            color: AppColors.secondary,
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ],
