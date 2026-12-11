@@ -96,7 +96,7 @@
   "projects": [
     {
       "title": "AROX — On-Demand Services Marketplace",
-      "description": "On-demand services marketplace with Client and Craftsman modes in one app, plus an Admin Dashboard for platform-wide operations and analytics. Across 60+ screens, 92 REST endpoints support the full booking-to-billing flow, with live Google Maps, open bidding, real-time chat, subscriptions and commissions, dispute handling, and FCM notifications.",
+      "description": "On-demand services marketplace with Client and Craftsman modes in one app, plus an Admin Dashboard for platform-wide operations and analytics. Integrates 92 REST API endpoints covering the full booking-to-billing lifecycle, with live Google Maps, open bidding, real-time chat, subscriptions and commissions, dispute handling, and FCM notifications.",
       "imageUrl": "assets/images/Arox.jpeg",
       "technologies": [
         "Flutter",
@@ -170,7 +170,7 @@
     },
     {
       "title": "LOKN — Full-Stack Video-First Dating Platform",
-      "description": "Turborepo full-stack platform (in pre-release testing) combining a 28-screen React Native (Expo) app, a Node.js/Fastify API with 136 operations, and a 19-page React admin portal. Backed by a 60-table PostgreSQL/PostGIS schema, JWT refresh rotation, AES-256-GCM encryption, staff MFA, Stripe & RevenueCat billing, Redis WebSockets, Docker, and 115 Vitest test files.",
+      "description": "Turborepo full-stack platform (in pre-release testing) combining a React Native (Expo) mobile app, a Node.js/Fastify API with 136 operations, and a React staff admin portal. Backed by a 60-table PostgreSQL/PostGIS schema, JWT refresh rotation, AES-256-GCM encryption, staff MFA, Stripe & RevenueCat billing, Redis WebSockets, Docker, and 115 Vitest test files.",
       "imageUrl": "assets/images/LOKN.png",
       "technologies": [
         "React Native (Expo)",
