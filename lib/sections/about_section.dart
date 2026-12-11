@@ -50,7 +50,7 @@ class AboutSection extends StatelessWidget {
                       size: 16,
                       color: AppColors.primary,
                     ),
-                    text: PortfolioData.personalInfo.location ?? 'Cairo, Egypt',
+                    text: PortfolioData.personalInfo.location ?? 'Sharjah, UAE',
                   ),
                   _InfoChip(
                     icon: const FaIcon(
@@ -58,8 +58,19 @@ class AboutSection extends StatelessWidget {
                       size: 16,
                       color: AppColors.primary,
                     ),
-                    text: '2+ Years Experience',
+                    text:
+                        '${PortfolioData.personalInfo.yearsOfExperience ?? '3'} Years Experience',
                   ),
+                  if (PortfolioData.personalInfo.availability != null &&
+                      PortfolioData.personalInfo.availability!.isNotEmpty)
+                    _InfoChip(
+                      icon: const FaIcon(
+                        FontAwesomeIcons.calendarCheck,
+                        size: 16,
+                        color: AppColors.primary,
+                      ),
+                      text: PortfolioData.personalInfo.availability!,
+                    ),
                   _InfoChip(
                     icon: const FaIcon(
                       FontAwesomeIcons.graduationCap,

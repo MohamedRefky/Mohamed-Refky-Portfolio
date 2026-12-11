@@ -45,7 +45,7 @@ class PersonalInfoModel {
       linkedin: json['linkedin'] as String? ?? '',
       email: json['email'] as String? ?? 'mohamedrefky9765@gmail.com',
       whatsappNumber: json['whatsappNumber'] as String? ?? '+201019964918',
-      phone: json['phone'] as String? ?? '+201019964918',
+      phone: json['phone'] as String? ?? '+971506375689',
       location: json['location'] as String?,
       yearsOfExperience: json['yearsOfExperience'] as String?,
       availability: json['availability'] as String?,

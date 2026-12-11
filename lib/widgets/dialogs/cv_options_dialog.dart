@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_constants.dart';
+import '../../core/data/portfolio_data.dart';
 import '../../core/theme/app_colors.dart';
 
 class CvOptionsDialog extends StatelessWidget {
@@ -107,7 +108,7 @@ class CvOptionsDialog extends StatelessWidget {
 
             // Subtitle
             Text(
-              'Mohamed Refky — Flutter Developer\n2+ Years Experience (Updated 2026)',
+              'Mohamed Refky — Flutter Developer\n${PortfolioData.personalInfo.yearsOfExperience ?? '3'} Years Experience (Updated 2026)',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                     color: AppColors.textSecondary,
                     height: 1.4,
