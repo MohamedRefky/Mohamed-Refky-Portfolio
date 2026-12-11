@@ -3,16 +3,17 @@
     "name": "Mohamed Refky",
     "title": "Flutter Developer | Mobile App Engineer",
     "description": "Flutter Developer with 3 years of experience building cross-platform mobile apps and responsive web platforms. Delivered 4 production apps to the App Store and Google Play across service marketplaces, jewelry commerce, and multi-vendor delivery.",
-    "about": "Computer Science graduate (Graduation Project: A+) and Flutter Developer with 3 years of experience. Delivered four production apps to the App Store and Google Play: AROX, MazidMart Customer and Admin, and Request. Also built two client Flutter Web platforms and an LMS, and taught 400+ students over 650+ hours.",
+    "about": "Computer Science graduate (Graduation Project: A+) and Software Engineer with 3 years of experience across Flutter and full-stack development. Delivered 10+ projects, including four live apps on the App Store and Google Play (AROX, MazidMart Customer and Admin, Request), the LOKN full-stack platform, Refaey Farm Tracker, client Flutter Web platforms, and Eduon LMS, while mentoring 400+ students over 650+ hours.",
     "image": "assets/images/my_image.jpg",
     "cv": "https://drive.google.com/file/d/133697e1OfhBOXgimyXtdXWm-KoubQSPn/view?usp=drive_link",
+    "certificatesUrl": "",
     "github": "https://github.com/MohamedRefky",
     "linkedin": "https://www.linkedin.com/in/mohamedrefky/",
     "email": "mohamedrefky9765@gmail.com",
     "location": "Sharjah, UAE",
     "yearsOfExperience": "3",
     "availability": "Immediate | Open across UAE",
-    "whatsappNumber": "+201019964918",
+    "whatsappNumber": "+971506375689",
     "phone": "+971506375689"
   },
   "stats": [
@@ -22,8 +23,8 @@
       "icon": "briefcase"
     },
     {
-      "title": "4",
-      "subtitle": "Apps Live on Both Stores",
+      "title": "10+",
+      "subtitle": "Projects Delivered",
       "icon": "mobileScreen"
     },
     {
@@ -66,22 +67,22 @@
   ],
   "experience": [
     {
-      "title": "Flutter Developer (Freelance, Per-Project)",
+      "title": "Software Engineer (Freelance, Per-Project)",
       "company": "Qatfa Code — Remote",
       "period": "Dec 2025 – Present",
-      "description": "Delivered four production apps to Google Play and the App Store: AROX, MazidMart Customer and Admin, and Request. Build Flutter features with BLoC/Cubit and GetX, integrate REST APIs, Supabase, FCM, and Google Maps, and manage store builds and releases. Continue maintaining AROX with updates, bug fixes, and Admin Dashboard improvements."
+      "description": "Delivered four production apps to Google Play and the App Store: AROX, MazidMart Customer and Admin, and Request, plus built LOKN end to end (React Native/Expo app, Node.js/Fastify API with PostgreSQL/PostGIS, and React staff admin portal, currently in pre-release testing). Ship features across BLoC/Cubit and GetX, REST and Supabase integrations, FCM, Google Maps, and live AROX maintenance."
     },
     {
-      "title": "Freelance Flutter Developer (Independent Projects)",
+      "title": "Freelance Software Developer (Independent Projects)",
       "company": "Remote",
       "period": "May 2026 – Present",
-      "description": "Delivered two Flutter Web and Firebase platforms for clients: The 5th Real Estate and Eng. Islam Ahmed Office. Independently built Eduon, an LMS with structured learning paths, YouTube streaming, and background notifications."
+      "description": "Delivered two client Flutter Web and Firebase platforms (The 5th Real Estate and Eng. Islam Ahmed Office), built Refaey Farm Tracker (an offline-first farm management web app with Cloud Firestore sync), and independently built Eduon LMS."
     },
     {
       "title": "Coding Instructor & Mentor",
       "company": "iSchool — Hybrid",
       "period": "April 2026 – Present",
-      "description": "Delivered 650+ hours of live instruction and mentorship to 400+ students through online and in-person sessions, selected via a competitive technical evaluation."
+      "description": "Taught Python, programming fundamentals, and mobile app development in 650+ live hours across 250+ sessions to 400+ students, online and in person, under Egypt's MCIT Digital Egypt Marvels initiative; selected via a competitive technical evaluation."
     },
     {
       "title": "Flutter Developer (Graduation Project)",
@@ -166,6 +167,42 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.Request.request"
     },
     {
+      "title": "LOKN — Full-Stack Video-First Dating Platform",
+      "description": "Turborepo full-stack platform (in pre-release testing) combining a 28-screen React Native (Expo) app, a Node.js/Fastify API with 136 operations, and a 19-page React admin portal. Backed by a 60-table PostgreSQL/PostGIS schema, JWT refresh rotation, AES-256-GCM encryption, staff MFA, Stripe & RevenueCat billing, Redis WebSockets, Docker, and 115 Vitest test files.",
+      "imageUrl": "",
+      "technologies": [
+        "React Native (Expo)",
+        "TypeScript",
+        "Node.js",
+        "Fastify",
+        "PostgreSQL/PostGIS",
+        "Redis",
+        "Stripe",
+        "RevenueCat",
+        "Docker",
+        "Vitest"
+      ],
+      "playStoreUrl": null,
+      "githubUrl": null,
+      "liveDemoUrl": null
+    },
+    {
+      "title": "Refaey Farm Tracker — Offline-First Farm Web App",
+      "description": "Mobile-first Arabic (RTL) web app built in vanilla JavaScript and used in production by a real poultry farm. Features a per-bird cost engine allocating shared expenses across multi-breed flocks, weighted-average feed inventory, and Cloud Firestore real-time sync on top of localStorage with offline recovery and a startup hydration guard.",
+      "imageUrl": "",
+      "technologies": [
+        "JavaScript (ES6+)",
+        "HTML",
+        "CSS",
+        "Cloud Firestore",
+        "Offline-First",
+        "Arabic RTL"
+      ],
+      "playStoreUrl": null,
+      "githubUrl": null,
+      "liveDemoUrl": null
+    },
+    {
       "title": "Eduon LMS",
       "description": "All-in-one learning app with structured learning paths and roadmaps, in-app video streaming with real-time progress tracking, secure Firebase Auth, background notifications, and a community hub connecting 8+ tech organizations (IEEE, GDG).",
       "imageUrl": "assets/images/EDUON.jpeg",
@@ -245,52 +282,70 @@
       "degree": "Bachelor of Science in Computer Science",
       "university": "Faculty of Computers and Artificial Intelligence, Benha University — Benha, Egypt",
       "period": "2020 – 2024",
-      "grade": "Very Good | Graduation Project: A+",
+      "grade": "Good | Graduation Project: A+",
       "icon": "graduationCap"
     }
   ],
   "certificates": [
     {
+      "title": "Flutter Diploma (Grade: 90%)",
+      "platform": "EraaSoft Academy",
+      "date": "Sep 2026",
+      "icon": "laptopCode"
+    },
+    {
       "title": "Mastering Clean Architecture & SOLID Principles",
       "platform": "Usama Elgendy",
-      "date": "2026",
+      "date": "Apr 2026 • 20 hours",
       "icon": "layerGroup"
     },
     {
       "title": "Flutter Master Course: From Zero To Hero",
       "platform": "Usama Elgendy",
-      "date": "",
+      "date": "Mar 2026 • 70 hours",
       "icon": "flutter"
     },
     {
       "title": "Dart Programming & OOP for Absolute Beginners",
       "platform": "Usama Elgendy",
-      "date": "",
+      "date": "Feb 2026 • 25 hours",
       "icon": "code"
     },
     {
       "title": "The Ultimate Git & GitHub Course",
       "platform": "Usama Elgendy",
-      "date": "",
+      "date": "Dec 2026 • 9 hours",
       "icon": "github"
     },
     {
-      "title": "Bachelor's in Computer Science (Very Good)",
-      "platform": "Benha University",
-      "date": "2024",
-      "icon": "graduationCap"
-    },
-    {
-      "title": "Flutter & Dart Development Diploma",
-      "platform": "EraaSoft",
-      "date": "2024",
-      "icon": "laptopCode"
+      "title": "Build with AI: Masr Edition",
+      "platform": "Google for Developers & ITI",
+      "date": "Jun 2026",
+      "icon": "brain"
     },
     {
       "title": "Flutter Development Course",
       "platform": "Eng. Tharwat Samy (Online)",
       "date": "2024 – 2025",
       "icon": "laptopCode"
+    },
+    {
+      "title": "Flutter & Dart Development Course",
+      "platform": "EraaSoft",
+      "date": "2024 • 120 hours",
+      "icon": "laptopCode"
+    },
+    {
+      "title": ".NET Development Training",
+      "platform": "Information Technology Institute (ITI)",
+      "date": "Jul – Sep 2023 • 120 hours",
+      "icon": "code"
+    },
+    {
+      "title": "Bachelor's in Computer Science (Good)",
+      "platform": "Benha University",
+      "date": "2020 – 2024",
+      "icon": "graduationCap"
     }
   ],
   "expertise": [
@@ -446,7 +501,12 @@
       "icon": "linkedin"
     },
     {
-      "platform": "WhatsApp",
+      "platform": "WhatsApp (UAE)",
+      "url": "https://wa.me/971506375689",
+      "icon": "whatsapp"
+    },
+    {
+      "platform": "WhatsApp (Egypt)",
       "url": "https://wa.me/201019964918",
       "icon": "whatsapp"
     },

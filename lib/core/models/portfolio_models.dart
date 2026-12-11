@@ -14,6 +14,7 @@ class PersonalInfoModel {
   final String? yearsOfExperience;
   final String? availability;
   final String? militaryService;
+  final String? certificatesUrl;
 
   const PersonalInfoModel({
     required this.name,
@@ -31,9 +32,11 @@ class PersonalInfoModel {
     this.yearsOfExperience,
     this.availability,
     this.militaryService,
+    this.certificatesUrl,
   });
 
   factory PersonalInfoModel.fromJson(Map<String, dynamic> json) {
+    final certsUrl = json['certificatesUrl'] as String?;
     return PersonalInfoModel(
       name: json['name'] as String? ?? 'Mohamed Refky',
       title: json['title'] as String? ?? 'Flutter Developer',
@@ -44,12 +47,14 @@ class PersonalInfoModel {
       github: json['github'] as String? ?? '',
       linkedin: json['linkedin'] as String? ?? '',
       email: json['email'] as String? ?? 'mohamedrefky9765@gmail.com',
-      whatsappNumber: json['whatsappNumber'] as String? ?? '+201019964918',
+      whatsappNumber: json['whatsappNumber'] as String? ?? '+971506375689',
       phone: json['phone'] as String? ?? '+971506375689',
       location: json['location'] as String?,
       yearsOfExperience: json['yearsOfExperience'] as String?,
       availability: json['availability'] as String?,
       militaryService: json['military_service'] as String?,
+      certificatesUrl:
+          (certsUrl != null && certsUrl.isNotEmpty) ? certsUrl : null,
     );
   }
 }
@@ -258,20 +263,24 @@ class CertificateModel {
   final String platform;
   final String date;
   final String icon;
+  final String? url;
 
   const CertificateModel({
     required this.title,
     required this.platform,
     required this.date,
     required this.icon,
+    this.url,
   });
 
   factory CertificateModel.fromJson(Map<String, dynamic> json) {
+    final certUrl = json['url'] as String?;
     return CertificateModel(
       title: json['title'] as String? ?? json['name'] as String? ?? '',
       platform: json['platform'] as String? ?? json['issuer'] as String? ?? '',
       date: json['date'] as String? ?? json['year'] as String? ?? '',
       icon: json['icon'] as String? ?? 'laptopCode',
+      url: (certUrl != null && certUrl.isNotEmpty) ? certUrl : null,
     );
   }
 }

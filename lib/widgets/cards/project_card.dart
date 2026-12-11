@@ -95,13 +95,51 @@ class _ProjectCardState extends State<ProjectCard> {
   }
 
   Widget _buildPreviewPlaceholder() {
-    final isDelivery = widget.title.toLowerCase().contains('request');
+    final lowerTitle = widget.title.toLowerCase();
+    final IconData iconData;
+    final String label;
+    final List<Color> gradientColors;
+
+    if (lowerTitle.contains('lokn')) {
+      iconData = Icons.videocam_rounded;
+      label = 'FULL-STACK VIDEO PLATFORM';
+      gradientColors = const [
+        Color(0xFF111827),
+        Color(0xFF31102F),
+        Color(0xFF4C1D95),
+      ];
+    } else if (lowerTitle.contains('refaey') || lowerTitle.contains('farm')) {
+      iconData = Icons.analytics_rounded;
+      label = 'OFFLINE-FIRST WEB APP';
+      gradientColors = const [
+        Color(0xFF0F172A),
+        Color(0xFF064E3B),
+        Color(0xFF1E293B),
+      ];
+    } else if (lowerTitle.contains('request')) {
+      iconData = Icons.delivery_dining_rounded;
+      label = 'ON-DEMAND DELIVERY';
+      gradientColors = const [
+        Color(0xFF111827),
+        Color(0xFF1E293B),
+        Color(0xFF312E81),
+      ];
+    } else {
+      iconData = Icons.apps_rounded;
+      label = 'PRODUCTION PROJECT';
+      gradientColors = const [
+        Color(0xFF111827),
+        Color(0xFF1E293B),
+        Color(0xFF312E81),
+      ];
+    }
+
     return Container(
-      decoration: const BoxDecoration(
+      decoration: BoxDecoration(
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [Color(0xFF111827), Color(0xFF1E293B), Color(0xFF312E81)],
+          colors: gradientColors,
         ),
       ),
       child: Stack(
@@ -144,16 +182,14 @@ class _ProjectCardState extends State<ProjectCard> {
                     border: Border.all(color: Colors.white24),
                   ),
                   child: Icon(
-                    isDelivery
-                        ? Icons.delivery_dining_rounded
-                        : Icons.diamond_rounded,
+                    iconData,
                     color: Colors.white,
                     size: 38,
                   ),
                 ),
                 const SizedBox(height: 14),
                 Text(
-                  isDelivery ? 'ON-DEMAND DELIVERY' : 'JEWELRY MARKETPLACE',
+                  label,
                   style: const TextStyle(
                     color: Colors.white70,
                     fontSize: 11,

@@ -77,7 +77,7 @@ class AboutSection extends StatelessWidget {
                       size: 16,
                       color: AppColors.primary,
                     ),
-                    text: 'B.Sc. Computer Science (Grade: A+)',
+                    text: 'B.Sc. Computer Science (Project: A+)',
                   ),
                   _InfoChip(
                     icon: const FaIcon(
